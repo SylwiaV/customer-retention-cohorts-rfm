@@ -1,4 +1,6 @@
 # Customer Retention: Monthly Cohorts and RFM Segmentation (BigQuery SQL)
+### Cohort retention
+Interactive version (Looker Studio): https://datastudio.google.com/s/o9QmVfohr-o
 
 ## Business question
 What share of new customers come back to buy again — and which customer segments drive most of the revenue?
